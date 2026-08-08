@@ -1,11 +1,17 @@
+# Nombre del proyecto
 PROYECTO DEL CURSO DE PROGRAMACIÓN I
-Lenguaje de programación a utilizar: Java
-
 Enfoque: Institciones públicas
+
+## Funcionalidades
+- Registro de beneficiarios/usuarios
+- Gestión de datos (CRUD)
+- Autenticación por perfiles y roles
+
+## Tecnologías
+Java
 
 Descripción: Pendiente
 Lugar a ejecutarse: Pendiente
 
-Autores: Bilda Quelex y Camila Pío
-Modificación por María Antonieta B. Cux
-Modificación por Emilio Dominguez
+## Autor
+Bilda Quelex y Camila Pío
